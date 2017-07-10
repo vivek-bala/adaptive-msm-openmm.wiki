@@ -58,4 +58,4 @@ In this experiment set, we vary the ensemble size [1,10,100] and the iterations 
 
 The various microstates and macrostates seem to end up with different fractional populations with different parameter combinations. I will verify that the state labels are indeed consistent across the results (I will use the cluster centers to verify the assignment of the state label). Even if we go ahead with the assumption that state label assignments, it is hard to look for consistency in the results. That might possibly not be unexpected from the science point of view. 
 
-TODO: Will also add the fractional population from the reference data
+TODO: Will also add the fractional population from the reference data; if some consistency or validation can be observed from the results then I will add exp C: varying duration of simulation with number of iterations.
