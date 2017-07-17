@@ -48,3 +48,5 @@ The various microstates and macrostates seem to end up with different fractional
 TODO: Will also add the fractional population from the reference data; if some consistency or validation can be observed from the results then I will add exp C: varying duration of simulation with number of iterations.
 
 The reference data is added as the first set of plots in this document. The results that are closest to the reference data are from exp B with the configurations(duration in ns, ensemble size, iterations): (1,1,100) and (1,10,10).
+
+Link to microstate plots: [Link](https://github.com/vivek-bala/adaptive-msm-openmm/wiki/MSM-report----microstates-only)
