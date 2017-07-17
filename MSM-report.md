@@ -25,49 +25,51 @@ In this experiment set, we vary the ensemble size [1,10,100] and the duration of
 
 **Macrostate fractional population**
 
-![](https://github.com/vivek-bala/adaptive-msm-openmm/blob/master/entk2/ala/exp_data/dur-100-ensemble-1-iters-1/macrostate-frac-pop.png)
+![](https://github.com/vivek-bala/adaptive-msm-openmm/blob/master/entk2/ala/exp_data/data_100/dur-100-ensemble-1-iters-1/macrostate-frac-pop.png)
 
-![](https://github.com/vivek-bala/adaptive-msm-openmm/blob/master/entk2/ala/exp_data/dur-10-ensemble-10-iters-1/macrostate-frac-pop.png)
+![](https://github.com/vivek-bala/adaptive-msm-openmm/blob/master/entk2/ala/exp_data/data_100/dur-10-ensemble-10-iters-1/macrostate-frac-pop.png)
 
-![](https://github.com/vivek-bala/adaptive-msm-openmm/blob/master/entk2/ala/exp_data/dur-1-ensemble-100-iters-1/macrostate-frac-pop.png)
+![](https://github.com/vivek-bala/adaptive-msm-openmm/blob/master/entk2/ala/exp_data/data_100/dur-1-ensemble-100-iters-1/macrostate-frac-pop.png)
 
 **Microstate fractional population**
 
-![](https://github.com/vivek-bala/adaptive-msm-openmm/blob/master/entk2/ala/exp_data/dur-100-ensemble-1-iters-1/microstate-frac-pop.png)
+![](https://github.com/vivek-bala/adaptive-msm-openmm/blob/master/entk2/ala/exp_data/data_100/dur-100-ensemble-1-iters-1/microstate-frac-pop.png)
 
-![](https://github.com/vivek-bala/adaptive-msm-openmm/blob/master/entk2/ala/exp_data/dur-10-ensemble-10-iters-1/microstate-frac-pop.png)
+![](https://github.com/vivek-bala/adaptive-msm-openmm/blob/master/entk2/ala/exp_data/data_100/dur-10-ensemble-10-iters-1/microstate-frac-pop.png)
 
-![](https://github.com/vivek-bala/adaptive-msm-openmm/blob/master/entk2/ala/exp_data/dur-1-ensemble-100-iters-1/microstate-frac-pop.png)
+![](https://github.com/vivek-bala/adaptive-msm-openmm/blob/master/entk2/ala/exp_data/data_100/dur-1-ensemble-100-iters-1/microstate-frac-pop.png)
 
 ![Legend](https://github.com/vivek-bala/adaptive-msm-openmm/blob/master/entk2/ala/exp_data/dur-1-ensemble-100-iters-1/microstate-legend.png)
 
 
 ### Exp B: Vary ensemble size and iterations
 
-In this experiment set, we vary the ensemble size [1,10,100] and the iterations [200,20,2] and keep the duration of each simulation constant at 1 ns. The aggregate simulated time is kept constant at 200ns.
+In this experiment set, we vary the ensemble size [1,10,100] and the iterations [100,10,1] and keep the duration of each simulation constant at 1 ns. The aggregate simulated time is kept constant at 200ns.
 
 **Macrostate fractional population**
 
-![](https://github.com/vivek-bala/adaptive-msm-openmm/blob/master/entk2/ala/exp_data/dur-1-ensemble-1-iters-200/macrostate-frac-pop.png)
+![](https://github.com/vivek-bala/adaptive-msm-openmm/blob/master/entk2/ala/exp_data/data_100/dur-1-ensemble-1-iters-100/macrostate-frac-pop.png)
 
-![](https://github.com/vivek-bala/adaptive-msm-openmm/blob/master/entk2/ala/exp_data/dur-1-ensemble-10-iters-20/macrostate-frac-pop.png)
+![](https://github.com/vivek-bala/adaptive-msm-openmm/blob/master/entk2/ala/exp_data/data_100/dur-1-ensemble-10-iters-10/macrostate-frac-pop.png)
 
-![](https://github.com/vivek-bala/adaptive-msm-openmm/blob/master/entk2/ala/exp_data/dur-1-ensemble-100-iters-2/macrostate-frac-pop.png)
+![](https://github.com/vivek-bala/adaptive-msm-openmm/blob/master/entk2/ala/exp_data/data_100/dur-1-ensemble-100-iters-1/macrostate-frac-pop.png)
 
 
 **Microstate fractional population**
 
-![](https://github.com/vivek-bala/adaptive-msm-openmm/blob/master/entk2/ala/exp_data/dur-1-ensemble-1-iters-200/microstate-frac-pop.png)
+![](https://github.com/vivek-bala/adaptive-msm-openmm/blob/master/entk2/ala/exp_data/data_100/dur-1-ensemble-1-iters-100/microstate-frac-pop.png)
 
-![](https://github.com/vivek-bala/adaptive-msm-openmm/blob/master/entk2/ala/exp_data/dur-1-ensemble-10-iters-20/microstate-frac-pop.png)
+![](https://github.com/vivek-bala/adaptive-msm-openmm/blob/master/entk2/ala/exp_data/data_100/dur-1-ensemble-10-iters-10/microstate-frac-pop.png)
 
-![](https://github.com/vivek-bala/adaptive-msm-openmm/blob/master/entk2/ala/exp_data/dur-1-ensemble-100-iters-2/microstate-frac-pop.png)
+![](https://github.com/vivek-bala/adaptive-msm-openmm/blob/master/entk2/ala/exp_data/data_100/dur-1-ensemble-100-iters-1/microstate-frac-pop.png)
 
-![Legend](https://github.com/vivek-bala/adaptive-msm-openmm/blob/master/entk2/ala/exp_data/dur-1-ensemble-100-iters-2/microstate-legend.png)
+![Legend](https://github.com/vivek-bala/adaptive-msm-openmm/blob/master/entk2/ala/exp_data/data_100/dur-1-ensemble-100-iters-1/microstate-legend.png)
 
 
 ## Inference/Comments
 
-The various microstates and macrostates seem to end up with different fractional populations with different parameter combinations. I will verify that the state labels are indeed consistent across the results (I will use the cluster centers to verify the assignment of the state label). Even if we go ahead with the assumption that state label assignments, it is hard to look for consistency in the results. That might possibly not be unexpected from the science point of view. 
+The various microstates and macrostates seem to end up with different fractional populations with different parameter combinations. Thus showing that the results are sensitive to the configuration of the experiment.
 
 TODO: Will also add the fractional population from the reference data; if some consistency or validation can be observed from the results then I will add exp C: varying duration of simulation with number of iterations.
+
+The reference data is added as the first set of plots in this document. The results that are closest to the reference data are from exp B with the configurations(duration in ns, ensemble size, iterations): (1,1,100) and (1,10,10).
