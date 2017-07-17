@@ -21,25 +21,25 @@ parameters - duration of the simulation (X ns), ensemble size (N) and total numb
 
 ### Exp A: Vary ensemble size and duration 
 
-In this experiment set, we vary the ensemble size [1,10,100] and the duration of each simulation [200,20,2] (ns) and keep the total number of iterations constant at 1. The aggregate simulated time is kept constant at 200ns.
+In this experiment set, we vary the ensemble size [1,10,100] and the duration of each simulation [100,10,1] (ns) and keep the total number of iterations constant at 1. The aggregate simulated time is kept constant at 200ns.
 
 **Macrostate fractional population**
 
-![](https://github.com/vivek-bala/adaptive-msm-openmm/blob/master/entk2/ala/exp_data/dur-200-ensemble-1-iters-1/macrostate-frac-pop.png)
+![](https://github.com/vivek-bala/adaptive-msm-openmm/blob/master/entk2/ala/exp_data/dur-100-ensemble-1-iters-1/macrostate-frac-pop.png)
 
-![](https://github.com/vivek-bala/adaptive-msm-openmm/blob/master/entk2/ala/exp_data/dur-20-ensemble-10-iters-1/macrostate-frac-pop.png)
+![](https://github.com/vivek-bala/adaptive-msm-openmm/blob/master/entk2/ala/exp_data/dur-10-ensemble-10-iters-1/macrostate-frac-pop.png)
 
-![](https://github.com/vivek-bala/adaptive-msm-openmm/blob/master/entk2/ala/exp_data/dur-2-ensemble-100-iters-1/macrostate-frac-pop.png)
+![](https://github.com/vivek-bala/adaptive-msm-openmm/blob/master/entk2/ala/exp_data/dur-1-ensemble-100-iters-1/macrostate-frac-pop.png)
 
 **Microstate fractional population**
 
-![](https://github.com/vivek-bala/adaptive-msm-openmm/blob/master/entk2/ala/exp_data/dur-200-ensemble-1-iters-1/microstate-frac-pop.png)
+![](https://github.com/vivek-bala/adaptive-msm-openmm/blob/master/entk2/ala/exp_data/dur-100-ensemble-1-iters-1/microstate-frac-pop.png)
 
-![](https://github.com/vivek-bala/adaptive-msm-openmm/blob/master/entk2/ala/exp_data/dur-20-ensemble-10-iters-1/microstate-frac-pop.png)
+![](https://github.com/vivek-bala/adaptive-msm-openmm/blob/master/entk2/ala/exp_data/dur-10-ensemble-10-iters-1/microstate-frac-pop.png)
 
-![](https://github.com/vivek-bala/adaptive-msm-openmm/blob/master/entk2/ala/exp_data/dur-2-ensemble-100-iters-1/microstate-frac-pop.png)
+![](https://github.com/vivek-bala/adaptive-msm-openmm/blob/master/entk2/ala/exp_data/dur-1-ensemble-100-iters-1/microstate-frac-pop.png)
 
-![Legend](https://github.com/vivek-bala/adaptive-msm-openmm/blob/master/entk2/ala/exp_data/dur-2-ensemble-100-iters-1/microstate-legend.png)
+![Legend](https://github.com/vivek-bala/adaptive-msm-openmm/blob/master/entk2/ala/exp_data/dur-1-ensemble-100-iters-1/microstate-legend.png)
 
 
 ### Exp B: Vary ensemble size and iterations
