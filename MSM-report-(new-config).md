@@ -11,6 +11,10 @@ parameters - duration of the simulation (X ns), ensemble size (N) and total numb
 
 ![](https://github.com/vivek-bala/adaptive-msm-openmm/blob/master/entk2/ala/ref_data/macrostate-frac-pop.png)
 
+**Uncertainty in eigen values**
+
+![](https://github.com/vivek-bala/adaptive-msm-openmm/blob/master/entk2/ala/ref_data/uncertainty-macro.png)
+
 
 ## Experiment Setup
 
@@ -26,6 +30,13 @@ In this experiment set, we vary the ensemble size [1,10,100] and the duration of
 
 ![](https://github.com/vivek-bala/adaptive-msm-openmm/blob/master/entk2/ala/exp_data/data_100_config_2/dur-1-ensemble-100-iters-1/macrostate-frac-pop.png)
 
+**Uncertainty in eigen values**
+
+![](https://github.com/vivek-bala/adaptive-msm-openmm/blob/master/entk2/ala/exp_data/data_100_with_ue/dur-100-ensemble-1-iters-1/uncertainty-macro.png)
+
+![](https://github.com/vivek-bala/adaptive-msm-openmm/blob/master/entk2/ala/exp_data/data_100_with_ue/dur-10-ensemble-10-iters-1/uncertainty-macro.png)
+
+![](https://github.com/vivek-bala/adaptive-msm-openmm/blob/master/entk2/ala/exp_data/data_100_with_ue/dur-1-ensemble-100-iters-1/uncertainty-macro.png)
 
 
 ### Exp B: Vary ensemble size and iterations
@@ -40,12 +51,16 @@ In this experiment set, we vary the ensemble size [1,10,100] and the iterations 
 
 ![](https://github.com/vivek-bala/adaptive-msm-openmm/blob/master/entk2/ala/exp_data/data_100_config_2/dur-1-ensemble-100-iters-1/macrostate-frac-pop.png)
 
+**Uncertainty in eigen values**
+
+**Ongoing**
+
 
 ## Inference/Comments
 
 We again see that the various macrostates seem to end up with different fractional populations with different parameter combinations. Thus showing that the results are sensitive to the configuration of the experiment.
 
-Nothing definite seems to be identified from the above results. I'm looking into uncertainty in eigen values as an observed value.
+**Note**: I have also presented the uncertainty in the eigen values of the macrostate transition matrix between the reference data and the experiment data. As can be seen, the relative order seems to be consistent between the two data and may be considered for validation purposes.
 
 Link to paper: https://www.nature.com/articles/srep31232. The paper discusses RMSD which I am not sure how to find as there is I can't find a function to produce that in msmbuilder. The other data discussed in the paper is free energy plots which we have visited before.
 
