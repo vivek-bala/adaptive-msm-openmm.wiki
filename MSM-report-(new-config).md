@@ -45,4 +45,8 @@ In this experiment set, we vary the ensemble size [1,10,100] and the iterations 
 
 We again see that the various macrostates seem to end up with different fractional populations with different parameter combinations. Thus showing that the results are sensitive to the configuration of the experiment.
 
+Nothing definite seems to be identified from the above results. I'm looking into uncertainty in eigen values as an observed value.
+
+Link to paper: https://www.nature.com/articles/srep31232. The paper discusses RMSD which I am not sure how to find as there is I can't find a function to produce that in msmbuilder. The other data discussed in the paper is free energy plots which we have visited before.
+
 The reference data is added as the first set of plots in this document. The results that are closest to the reference data are from exp B with the configurations(duration in ns, ensemble size, iterations): (1,1,100) and (1,10,10).
