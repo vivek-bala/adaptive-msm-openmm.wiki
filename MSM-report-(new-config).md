@@ -53,14 +53,18 @@ In this experiment set, we vary the ensemble size [1,10,100] and the iterations 
 
 **Uncertainty in eigen values**
 
-**Ongoing**
+![](https://github.com/vivek-bala/adaptive-msm-openmm/blob/master/entk2/ala/exp_data/data_100_with_ue/dur-1-ensemble-1-iters-100/uncertainty-macro.png)
+
+![](https://github.com/vivek-bala/adaptive-msm-openmm/blob/master/entk2/ala/exp_data/data_100_with_ue/dur-1-ensemble-10-iters-10/uncertainty-macro.png)
+
+![](https://github.com/vivek-bala/adaptive-msm-openmm/blob/master/entk2/ala/exp_data/data_100_with_ue/dur-1-ensemble-100-iters-1/uncertainty-macro.png)
 
 
 ## Inference/Comments
 
 We again see that the various macrostates seem to end up with different fractional populations with different parameter combinations. Thus showing that the results are sensitive to the configuration of the experiment.
 
-**Note**: I have also presented the uncertainty in the eigen values of the macrostate transition matrix between the reference data and the experiment data. As can be seen, the relative order seems to be consistent between the two data and may be considered for validation purposes.
+**Note**: I have also presented the uncertainty in the eigen values of the macrostate transition matrix between the reference data and the experiment data. As can be seen in the corresponding plots in exp A, the relative order seems to be consistent between the two data and may be considered for validation purposes. In the uncertainty plots in exp B, you can see how the uncertainty reduces and tends to a steady state as a consequence of more iterations. This may be used for a weak validation of implementation of the algorithm (possibly with more iterations to add more data points showing strongly the steady state behaviour).
 
 Link to paper: https://www.nature.com/articles/srep31232. The paper discusses RMSD which I am not sure how to find as there is I can't find a function to produce that in msmbuilder. The other data discussed in the paper is free energy plots which we have visited before.
 
