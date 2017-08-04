@@ -31,3 +31,4 @@
     * Reference data: https://figshare.com/articles/new_fileset/1026131
     * MSMBuilder version: 3.8
     * Results: https://github.com/vivek-bala/adaptive-msm-openmm/wiki/MSM-report-(new-config)
+    * Scripts and raw data: https://github.com/vivek-bala/adaptive-msm-openmm/tree/master/entk2/ala/exp_data
