@@ -25,6 +25,7 @@
         * Plot: ![](https://github.com/radical-experiments/adaptive-entk-data-plots/blob/master/adaptive-msm/new_tracks/data_02_27_2017/track2/plots/free_energy_hist_iter8.png)
         * Script: https://github.com/radical-experiments/adaptive-entk-data-plots/blob/master/adaptive-msm/new_tracks/data_02_27_2017/track2/plot_pmf_adap_msm.ipynb
 
+* I also made attempts with different versions of msmbuilder and pyemma to generate psi-phi plots with the above data. Unfortunately, couldn't go too far ahead. For example, the latest version of msmbuilder documentation (and to an extent api) let's you plot along tica coordinates. I was not able to find the methods to generate plots/data along psi-phi values.
 
 * Investigation of fractional population and uncertainty in eigen values
 
